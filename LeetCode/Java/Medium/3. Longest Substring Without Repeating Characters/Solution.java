@@ -9,7 +9,7 @@ class Solution {
         for(int r=0;r<s.length();r++){
             while(map.contains(s.charAt(r))){
                 map.remove(s.charAt(left));
-                left++;Aishu_2008
+                left++;
             }
             map.add(s.charAt(r));
             max=Math.max(max,r-left+1);
